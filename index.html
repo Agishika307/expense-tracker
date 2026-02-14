@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <button id="theme-toggle">🌙 Dark Mode</button>
+        <button id="logout-btn">Logout</button>
+
+
+        <h1>Expense Tracker Dashboard</h1>
+
+        <div class="summary">
+            <div class="card">
+                <h3>Balance</h3>
+                <p id="balance">₹0</p>
+            </div>
+            <div class="card income">
+                <h3>Income</h3>
+                <p id="income">₹0</p>
+            </div>
+            <div class="card expense">
+                <h3>Expense</h3>
+                <p id="expense">₹0</p>
+            </div>
+        </div>
+
+        <form id="transaction-form">
+            <input type="text" id="title" placeholder="Enter Title" required>
+            <input type="number" id="amount" placeholder="Enter Amount" required>
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <button type="submit">Add Transaction</button>
+        </form>
+        <button id="show-chart-btn">Show Income vs Expense Chart</button>
+
+<div id="chart-container" style="display:none; margin-top:20px;">
+    <canvas id="comparisonChart"></canvas>
+</div>
+
+
+        <ul id="transaction-list"></ul>
+
+        <canvas id="expenseChart"></canvas>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
